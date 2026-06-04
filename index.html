@@ -4,11 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bentley Kids - Ropa Infantil de Calidad</title>
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f9f9; /* Fondo con un toque sutil de azul/verde muy limpio */
+            background-color: #f4f9f9;
             color: #333333;
         }
         .navbar {
@@ -17,11 +19,10 @@
         }
         .navbar-brand {
             font-weight: bold;
-            color: #00b4d8 !important; /* Azul celeste vibrante e infantil */
+            color: #00b4d8 !important;
             font-size: 1.6rem;
         }
         .hero-section {
-            /* Degradado suave de Azul Celeste a Verde Pastel */
             background: linear-gradient(135deg, #e0f2fe 0%, #dcfce7 100%);
             padding: 80px 0;
             border-bottom: 3px solid #ffffff;
@@ -41,14 +42,14 @@
         .product-img-container {
             height: 300px;
             overflow: hidden;
-            background-color: #f0fdf4; /* Fondo verde muy claro para destacar el producto */
+            background-color: #f0fdf4;
             position: relative;
         }
         .badge-stock {
             position: absolute;
             top: 15px;
             right: 15px;
-            background-color: #22c55e; /* Verde para disponibilidad */
+            background-color: #22c55e;
             color: white;
             font-weight: bold;
         }
@@ -65,7 +66,7 @@
             color: white;
         }
         .btn-buy {
-            background-color: #22c55e; /* Botón de compra verde */
+            background-color: #22c55e;
             color: white;
             border-radius: 8px;
             font-weight: bold;
@@ -75,7 +76,7 @@
             color: white;
         }
         .btn-cash {
-            background-color: #0077b6; /* Azul para contraentrega */
+            background-color: #0077b6;
             color: white;
             border-radius: 8px;
             font-weight: bold;
@@ -95,231 +96,312 @@
         .legal-link:hover {
             color: #ffffff;
         }
+        .section-title {
+            font-weight: bold;
+        }
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 2rem;
+            }
+        }
     </style>
 </head>
 <body>
 
-    <header id="inicio">
-        <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3">
-            <div class="container">
-                <a class="navbar-brand" href="#">👶 BENTLEY KIDS</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                    <ul class="navbar-nav gap-3">
-                        <li class="nav-item"><a class="nav-link fw-semibold active" href="#inicio">Inicio</a></li>
-                        <li class="nav-item"><a class="nav-link fw-semibold" href="#productos">Productos</a></li>
-                        <li class="nav-item"><a class="nav-link fw-semibold" href="#contacto">Contacto</a></li>
+<!-- NAVBAR -->
+<header id="inicio">
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">👶 BENTLEY KIDS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a class="nav-link fw-semibold active" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#productos">Productos</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#contacto">Contacto</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="#video">Video</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO / INICIO -->
+<section class="hero-section text-center" style="margin-top: 80px;">
+    <div class="container py-5">
+        <span class="badge bg-white text-info shadow-sm px-3 py-2 rounded-pill mb-3 fw-bold text-uppercase">
+            Nueva Colección Infantil
+        </span>
+        <h1 class="display-4 fw-bold mb-3 text-dark">Bentley Kids</h1>
+        <p class="lead mx-auto mb-4 text-secondary" style="max-width: 750px;">
+            Una marca de ropa infantil que combina comodidad, diseño y materiales de calidad, pensada para acompañar
+            el crecimiento de los niños en diferentes etapas, integrando juego, estilo y libertad de movimiento.
+        </p>
+        <a href="#productos" class="btn btn-custom btn-lg shadow-sm">Explorar Catálogo</a>
+    </div>
+</section>
+
+<!-- PRODUCTOS -->
+<main class="container my-5 py-4" id="productos">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold display-6 section-title">Nuestros Productos</h2>
+        <p class="text-muted mx-auto" style="max-width: 650px;">
+            Nuestros productos se distinguen por su calidad y comodidad, pensados para que tus hijos estén a la moda,
+            pero preparados para la aventura que se encuentra en cada rincón de su imaginación.
+        </p>
+    </div>
+
+    <div class="row g-4">
+        <!-- Producto 1 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-product h-100 p-2">
+                <div class="product-img-container rounded d-flex align-items-center justify-content-center">
+                    <svg viewBox="0 0 100 100" width="70%" height="70%">
+                        <circle cx="50" cy="50" r="40" fill="#e0f2fe"/>
+                        <path d="M35 40 L45 25 L55 25 L65 40 L60 45 L55 35 L55 75 L45 75 L45 35 L40 45 Z" fill="#00b4d8"/>
+                        <circle cx="50" cy="45" r="3" fill="#ffffff"/>
+                        <circle cx="50" cy="55" r="3" fill="#ffffff"/>
+                    </svg>
+                    <span class="badge badge-stock px-2 py-1 rounded-pill">En Stock</span>
+                </div>
+                <div class="card-body d-flex flex-column justify-content-between">
+                    <div>
+                        <h4 class="card-title fw-bold fs-5 mb-1">CONJUNTO OSLO NIÑA</h4>
+                        <p class="text-danger small fw-semibold mb-2">🔥 Últimas unidades disponibles</p>
+                        <h3 class="fw-bold text-dark mb-3">$95.000,00</h3>
+                        <div class="mb-3">
+                            <label class="small fw-bold text-muted d-block mb-1">COLOR: NEGRO</label>
+                            <div class="d-flex gap-1 align-items-center">
+                                <span class="d-inline-block rounded-circle bg-dark border" style="width: 20px; height: 20px;"></span>
+                                <span class="d-inline-block rounded-circle border" style="width: 20px; height: 20px; background-color: #00b4d8;"></span>
+                                <span class="d-inline-block rounded-circle border" style="width: 20px; height: 20px; background-color: #86efac;"></span>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="small fw-bold text-muted d-block mb-1">TALLA AVAILABLE</label>
+                            <div class="d-flex gap-1">
+                                <span class="badge bg-dark text-white rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">4</span>
+                                <span class="badge bg-light text-dark border rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">6</span>
+                                <span class="badge bg-light text-dark border rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-grid gap-2 mt-3">
+                        <button class="btn btn-dark btn-sm py-2 text-uppercase">Agregar al carrito</button>
+                        <button class="btn btn-buy btn-sm py-2 text-uppercase">Comprar Ahora</button>
+                        <button class="btn btn-cash btn-sm py-2">🚚 PAGA EN CASA</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Producto 2 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-product h-100 p-2">
+                <div class="product-img-container rounded d-flex align-items-center justify-content-center">
+                    <svg viewBox="0 0 100 100" width="70%" height="70%">
+                        <circle cx="50" cy="50" r="40" fill="#dcfce7"/>
+                        <path d="M30 35 L40 25 L60 25 L70 35 L65 55 L65 75 L35 75 L35 55 Z" fill="#22c55e"/>
+                        <path d="M50 25 L50 75" stroke="#ffffff" stroke-width="2"/>
+                        <path d="M30 35 L40 45 L35 55" fill="none" stroke="#22c55e" stroke-width="3"/>
+                        <path d="M70 35 L60 45 L65 55" fill="none" stroke="#22c55e" stroke-width="3"/>
+                    </svg>
+                    <span class="badge badge-stock px-2 py-1 rounded-pill">En Stock</span>
+                </div>
+                <div class="card-body d-flex flex-column justify-content-between">
+                    <div>
+                        <h4 class="card-title fw-bold fs-5 mb-1">CHAQUETA ONION</h4>
+                        <p class="text-danger small fw-semibold mb-2">🔥 Tendencia de temporada</p>
+                        <h3 class="fw-bold text-dark mb-3">$71.000,00</h3>
+                        <div class="mb-3">
+                            <label class="small fw-bold text-muted d-block mb-1">COLOR: VINO TINTO</label>
+                            <div class="d-flex gap-1 align-items-center">
+                                <span class="d-inline-block rounded-circle border" style="width: 20px; height: 20px; background-color: #58181f;"></span>
+                                <span class="d-inline-block rounded-circle border" style="width: 20px; height: 20px; background-color: #00b4d8;"></span>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="small fw-bold text-muted d-block mb-1">TALLA AVAILABLE</label>
+                            <div class="d-flex gap-1">
+                                <span class="badge bg-dark text-white rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">6</span>
+                                <span class="badge bg-light text-dark border rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">8</span>
+                                <span class="badge bg-light text-dark border rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">10</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-grid gap-2 mt-3">
+                        <button class="btn btn-dark btn-sm py-2 text-uppercase">Agregar al carrito</button>
+                        <button class="btn btn-buy btn-sm py-2 text-uppercase">Comprar Ahora</button>
+                        <button class="btn btn-cash btn-sm py-2">🚚 PAGA EN CASA</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Producto 3 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card card-product h-100 p-2">
+                <div class="product-img-container rounded d-flex align-items-center justify-content-center">
+                    <svg viewBox="0 0 100 100" width="70%" height="70%">
+                        <circle cx="50" cy="50" r="40" fill="#e0f2fe"/>
+                        <path d="M30 65 C 30 35, 70 35, 70 65 Z" fill="#00b4d8"/>
+                        <circle cx="50" cy="35" r="8" fill="#22c55e"/>
+                        <rect x="26" y="62" width="48" height="6" rx="3" fill="#1e293b"/>
+                    </svg>
+                    <span class="badge badge-stock px-2 py-1 rounded-pill">En Stock</span>
+                </div>
+                <div class="card-body d-flex flex-column justify-content-between">
+                    <div>
+                        <h4 class="card-title fw-bold fs-5 mb-1">GORRO BENTLEY</h4>
+                        <p class="text-success small fw-semibold mb-2">✨ El accesorio más buscado</p>
+                        <h3 class="fw-bold text-dark mb-3">$9.900,00</h3>
+                        <div class="mb-3">
+                            <label class="small fw-bold text-muted d-block mb-1">COLOR: VARIEDAD MULTICOLOR</label>
+                            <div class="d-flex gap-1 align-items-center">
+                                <span class="d-inline-block rounded-circle border" style="width: 16px; height: 16px; background-color: #dfa2b3;"></span>
+                                <span class="d-inline-block rounded-circle border" style="width: 16px; height: 16px; background-color: #00b4d8;"></span>
+                                <span class="d-inline-block rounded-circle border" style="width: 16px; height: 16px; background-color: #86efac;"></span>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label class="small fw-bold text-muted d-block mb-1">TALLA AVAILABLE</label>
+                            <span class="badge bg-dark text-white rounded-pill px-3 py-2" style="font-size: 0.75rem;">Talla única</span>
+                        </div>
+                    </div>
+                    <div class="d-grid gap-2 mt-3">
+                        <button class="btn btn-dark btn-sm py-2 text-uppercase">Agregar al carrito</button>
+                        <button class="btn btn-buy btn-sm py-2 text-uppercase">Comprar Ahora</button>
+                        <button class="btn btn-cash btn-sm py-2">🚚 PAGA EN CASA</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!-- NOSOTROS -->
+<section id="nosotros" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="section-title text-center mb-4">Nosotros</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <p class="mb-3">
+                    Bentley Kids nace con el propósito de ofrecer indumentaria infantil que acompañe el desarrollo
+                    de niñas y niños desde una perspectiva de comodidad, seguridad y expresión libre. Cada prenda
+                    está pensada para respetar la movilidad, la curiosidad y el juego como eje central de la infancia.
+                </p>
+                <p class="mb-3">
+                    Nuestro diseño integra colores, texturas y formas que dialogan con el mundo infantil, manteniendo
+                    estándares de calidad y durabilidad. La marca se inspira en la idea de que la ropa no solo viste,
+                    sino que también acompaña experiencias significativas en la vida de los niños.
+                </p>
+                <p>
+                    El sitio web Bentley Kids ha sido desarrollado aplicando metodología ágil Scrum, lo que ha permitido
+                    iterar sobre el diseño, la estructura y la experiencia de usuario, incorporando mejoras continuas
+                    a partir de pruebas y retroalimentación.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- VIDEO -->
+<section id="video" class="py-5 bg-white">
+    <div class="container">
+        <h2 class="section-title text-center mb-4">Video del Proyecto</h2>
+        <p class="text-center mb-4">
+            En el siguiente video se presenta el proceso de diseño y desarrollo del sitio web Bentley Kids,
+            incluyendo la aplicación de la metodología ágil Scrum.
+        </p>
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="ratio ratio-16x9">
+                    <iframe src="https://canva.link/x3b9fgg812na9ic"
+                            title="Video del proyecto Bentley Kids"
+                            allowfullscreen></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO / FOOTER -->
+<footer class="py-5" id="contacto">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-6">
+                <h4 class="fw-bold text-info mb-3 fs-5">Déjanos tus datos</h4>
+                <p class="small text-white-50">
+                    Contacta para comprar o pedir información adicional sobre nuestras colecciones.
+                </p>
+                <form onsubmit="event.preventDefault(); mostrarConfirmacion();">
+                    <div class="mb-2">
+                        <input type="text" class="form-control form-control-sm" placeholder="Nombre" required>
+                    </div>
+                    <div class="mb-2">
+                        <input type="tel" class="form-control form-control-sm" placeholder="Teléfono" required>
+                    </div>
+                    <div class="mb-2">
+                        <input type="email" class="form-control form-control-sm" placeholder="Correo" required>
+                    </div>
+                    <div class="mb-2">
+                        <select class="form-select form-select-sm">
+                            <option selected>Producto de interés</option>
+                            <option>Conjunto Oslo Niña</option>
+                            <option>Chaqueta Onion</option>
+                            <option>Gorro Bentley</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-info btn-sm w-100 fw-bold mt-2 text-white">
+                        Enviar Mensaje
+                    </button>
+                    <div id="confirmacion" class="alert alert-success mt-3 d-none">
+                        ¡Información registrada con éxito! Gracias por contactarte con Bentley Kids.
+                    </div>
+                </form>
+            </div>
+
+            <div class="col-md-6 d-flex flex-column justify-content-between text-md-end">
+                <div>
+                    <h4 class="fw-bold mb-3 fs-5 text-white">Información Legal</h4>
+                    <ul class="list-unstyled small text-white-50 lh-lg">
+                        <li><a href="#" class="legal-link">Línea ética</a></li>
+                        <li><a href="#" class="legal-link">Protección de datos</a></li>
+                        <li><a href="#" class="legal-link">Aviso de privacidad</a></li>
+                        <li><a href="#" class="legal-link">Términos y condiciones</a></li>
                     </ul>
                 </div>
+                <div class="mt-4">
+                    <span class="d-block small text-white-50 mb-2">Redes sociales asociadas:</span>
+                    <a href="#" class="badge bg-primary text-decoration-none me-1 px-3 py-2">Facebook</a>
+                    <a href="#" class="badge bg-danger text-decoration-none me-1 px-3 py-2">Instagram</a>
+                    <a href="#" class="badge bg-success text-decoration-none px-3 py-2">WhatsApp</a>
+                </div>
             </div>
-        </nav>
-    </header>
-
-    <section class="hero-section text-center" style="margin-top: 80px;">
-        <div class="container py-5">
-            <span class="badge bg-white text-info shadow-sm px-3 py-2 rounded-pill mb-3 fw-bold text-uppercase">Nueva Colección Infantil</span>
-            <h1 class="display-4 fw-bold mb-3 text-dark">¿QUIÉNES SOMOS?</h1>
-            <p class="lead mx-auto mb-4 text-secondary" style="max-width: 750px;">
-                Una marca de ropa infantil que combina comodidad, diseño y materiales de calidad, pensada para acompañar el crecimiento de los niños en diferentes etapas.
-            </p>
-            <a href="#productos" class="btn btn-custom btn-lg shadow-sm">Explorar Catálogo</a>
         </div>
-    </section>
 
-    <main class="container my-5 py-4" id="productos">
-        <div class="text-center mb-5">
-            <h2 class="fw-bold display-6">Nuestros Productos</h2>
-            <p class="text-muted mx-auto" style="max-width: 650px;">
-                Nuestros productos se distinguen por su calidad y comodidad, son pensados para que tus hijos estén a la moda, pero preparados para la aventura que se encuentran en cada rincón de su imaginación.
+        <hr class="my-4 border-secondary">
+
+        <div class="text-center text-white-50 small">
+            <p class="mb-0">
+                &copy; 2026 Bentley Kids. Proyecto Universitario en Ingeniería de Software. Desarrollado con Bootstrap 5.
+            </p>
+            <p class="mb-0">
+                Versión Sprint 4 – Última actualización: Mayo 2026.
             </p>
         </div>
+    </div>
+</footer>
 
-        <div class="row g-4">
-            
-            <div class="col-md-6 col-lg-4">
-                <div class="card card-product h-100 p-2">
-                    <div class="product-img-container rounded d-flex align-items-center justify-content-center">
-                        <svg viewBox="0 0 100 100" width="70%" height="70%">
-                            <circle cx="50" cy="50" r="40" fill="#e0f2fe"/>
-                            <path d="M35 40 L45 25 L55 25 L65 40 L60 45 L55 35 L55 75 L45 75 L45 35 L40 45 Z" fill="#00b4d8"/>
-                            <circle cx="50" cy="45" r="3" fill="#ffffff"/>
-                            <circle cx="50" cy="55" r="3" fill="#ffffff"/>
-                        </svg>
-                        <span class="badge badge-stock px-2 py-1 rounded-pill">En Stock</span>
-                    </div>
-                    <div class="card-body d-flex flex-column justify-content-between">
-                        <div>
-                            <h4 class="card-title fw-bold fs-5 mb-1">CONJUNTO OSLO NIÑA</h4>
-                            <p class="text-danger small fw-semibold mb-2">🔥 Últimas unidades disponibles</p>
-                            <h3 class="fw-bold text-dark mb-3">$95.000,00</h3>
-                            
-                            <div class="mb-3">
-                                <label class="small fw-bold text-muted d-block mb-1">COLOR: NEGRO</label>
-                                <div class="d-flex gap-1 align-items-center">
-                                    <span class="d-inline-block rounded-circle bg-dark border" style="width: 20px; height: 20px;"></span>
-                                    <span class="d-inline-block rounded-circle border" style="width: 20px; height: 20px; background-color: #00b4d8;"></span>
-                                    <span class="d-inline-block rounded-circle border" style="width: 20px; height: 20px; background-color: #86efac;"></span>
-                                </div>
-                            </div>
-
-                            <div class="mb-3">
-                                <label class="small fw-bold text-muted d-block mb-1">TALLA AVAILABLE</label>
-                                <div class="d-flex gap-1">
-                                    <span class="badge bg-dark text-white rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">4</span>
-                                    <span class="badge bg-light text-dark border rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">6</span>
-                                    <span class="badge bg-light text-dark border rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">8</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="d-grid gap-2 mt-3">
-                            <button class="btn btn-dark btn-sm py-2 text-uppercase">Agregar al carrito</button>
-                            <button class="btn btn-buy btn-sm py-2 text-uppercase">Comprar Ahora</button>
-                            <button class="btn btn-cash btn-sm py-2">🚚 PAGA EN CASA</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <div class="card card-product h-100 p-2">
-                    <div class="product-img-container rounded d-flex align-items-center justify-content-center">
-                        <svg viewBox="0 0 100 100" width="70%" height="70%">
-                            <circle cx="50" cy="50" r="40" fill="#dcfce7"/>
-                            <path d="M30 35 L40 25 L60 25 L70 35 L65 55 L65 75 L35 75 L35 55 Z" fill="#22c55e"/>
-                            <path d="M50 25 L50 75" stroke="#ffffff" stroke-width="2"/>
-                            <path d="M30 35 L40 45 L35 55" fill="none" stroke="#22c55e" stroke-width="3"/>
-                            <path d="M70 35 L60 45 L65 55" fill="none" stroke="#22c55e" stroke-width="3"/>
-                        </svg>
-                        <span class="badge badge-stock px-2 py-1 rounded-pill">En Stock</span>
-                    </div>
-                    <div class="card-body d-flex flex-column justify-content-between">
-                        <div>
-                            <h4 class="card-title fw-bold fs-5 mb-1">CHAQUETA ONION</h4>
-                            <p class="text-danger small fw-semibold mb-2">🔥 Tendencia de temporada</p>
-                            <h3 class="fw-bold text-dark mb-3">$71.000,00</h3>
-                            
-                            <div class="mb-3">
-                                <label class="small fw-bold text-muted d-block mb-1">COLOR: VINO TINTO</label>
-                                <div class="d-flex gap-1 align-items-center">
-                                    <span class="d-inline-block rounded-circle border" style="width: 20px; height: 20px; background-color: #58181f;"></span>
-                                    <span class="d-inline-block rounded-circle border" style="width: 20px; height: 20px; background-color: #00b4d8;"></span>
-                                </div>
-                            </div>
-
-                            <div class="mb-3">
-                                <label class="small fw-bold text-muted d-block mb-1">TALLA AVAILABLE</label>
-                                <div class="d-flex gap-1">
-                                    <span class="badge bg-dark text-white rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">6</span>
-                                    <span class="badge bg-light text-dark border rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">8</span>
-                                    <span class="badge bg-light text-dark border rounded-circle p-2 d-flex align-items-center justify-content-center" style="width: 30px; height: 30px; font-size: 0.75rem;">10</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="d-grid gap-2 mt-3">
-                            <button class="btn btn-dark btn-sm py-2 text-uppercase">Agregar al carrito</button>
-                            <button class="btn btn-buy btn-sm py-2 text-uppercase">Comprar Ahora</button>
-                            <button class="btn btn-cash btn-sm py-2">🚚 PAGA EN CASA</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-md-6 col-lg-4">
-                <div class="card card-product h-100 p-2">
-                    <div class="product-img-container rounded d-flex align-items-center justify-content-center">
-                        <svg viewBox="0 0 100 100" width="70%" height="70%">
-                            <circle cx="50" cy="50" r="40" fill="#e0f2fe"/>
-                            <path d="M30 65 C 30 35, 70 35, 70 65 Z" fill="#00b4d8"/>
-                            <circle cx="50" cy="35" r="8" fill="#22c55e"/>
-                            <rect x="26" y="62" width="48" height="6" rx="3" fill="#1e293b"/>
-                        </svg>
-                        <span class="badge badge-stock px-2 py-1 rounded-pill">En Stock</span>
-                    </div>
-                    <div class="card-body d-flex flex-column justify-content-between">
-                        <div>
-                            <h4 class="card-title fw-bold fs-5 mb-1">GORRO BENTLEY</h4>
-                            <p class="text-success small fw-semibold mb-2">✨ El accesorio más buscado</p>
-                            <h3 class="fw-bold text-dark mb-3">$9.900,00</h3>
-                            
-                            <div class="mb-3">
-                                <label class="small fw-bold text-muted d-block mb-1">COLOR: VARIEDAD MULTICOLOR</label>
-                                <div class="d-flex gap-1 align-items-center">
-                                    <span class="d-inline-block rounded-circle border" style="width: 16px; height: 16px; background-color: #dfa2b3;"></span>
-                                    <span class="d-inline-block rounded-circle border" style="width: 16px; height: 16px; background-color: #00b4d8;"></span>
-                                    <span class="d-inline-block rounded-circle border" style="width: 16px; height: 16px; background-color: #86efac;"></span>
-                                </div>
-                            </div>
-
-                            <div class="mb-3">
-                                <label class="small fw-bold text-muted d-block mb-1">TALLA AVAILABLE</label>
-                                <span class="badge bg-dark text-white rounded-pill px-3 py-2" style="font-size: 0.75rem;">Talla única</span>
-                            </div>
-                        </div>
-
-                        <div class="d-grid gap-2 mt-3">
-                            <button class="btn btn-dark btn-sm py-2 text-uppercase">Agregar al carrito</button>
-                            <button class="btn btn-buy btn-sm py-2 text-uppercase">Comprar Ahora</button>
-                            <button class="btn btn-cash btn-sm py-2">🚚 PAGA EN CASA</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </main>
-
-    <footer class="py-5" id="contacto">
-        <div class="container">
-            <div class="row g-4">
-                <div class="col-md-6">
-                    <h4 class="fw-bold text-info mb-3 fs-5">Déjanos tus datos</h4>
-                    <p class="small text-white-50">Contactar para comprar o pedir información adicional sobre colecciones.</p>
-                    <form onsubmit="event.preventDefault(); alert('¡Información registrada con éxito!');">
-                        <div class="mb-2"><input type="text" class="form-control form-control-sm" placeholder="Nombre" required></div>
-                        <div class="mb-2"><input type="tel" class="form-control form-control-sm" placeholder="Teléfono" required></div>
-                        <div class="mb-2"><input type="email" class="form-control form-control-sm" placeholder="Correo" required></div>
-                        <div class="mb-2">
-                            <select class="form-select form-select-sm">
-                                <option selected>Producto de interés</option>
-                                <option>Conjunto Oslo Niña</option>
-                                <option>Chaqueta Onion</option>
-                                <option>Gorro Bentley</option>
-                            </select>
-                        </div>
-                        <button type="submit" class="btn btn-info btn-sm w-100 fw-bold mt-2 text-white">Enviar Mensaje</button>
-                    </form>
-                </div>
-
-                <div class="col-md-6 d-flex flex-column justify-content-between text-md-end">
-                    <div>
-                        <h4 class="fw-bold mb-3 fs-5 text-white">Información Legal</h4>
-                        <ul class="list-unstyled small text-white-50 lh-lg">
-                            <li><a href="#" class="legal-link">Línea ética</a></li>
-                            <li><a href="#" class="legal-link">Protección de datos</a></li>
-                            <li><a href="#" class="legal-link">Aviso de privacidad</a></li>
-                            <li><a href="#" class="legal-link">Términos y condiciones</a></li>
-                        </ul>
-                    </div>
-                    <div class="mt-4">
-                        <span class="d-block small text-white-50 mb-2">Redes sociales asociadas:</span>
-                        <a href="#" class="badge bg-primary text-decoration-none me-1 px-3 py-2">Facebook</a>
-                        <a href="#" class="badge bg-danger text-decoration-none me-1 px-3 py-2">Instagram</a>
-                        <a href="#" class="badge bg-success text-decoration-none px-3 py-2">WhatsApp</a>
-                    </div>
-                </div>
-            </div>
-            
-            <hr class="my-4 border-secondary">
-            <div class="text-center text-white-50 small">
-                <p class="mb-0">&copy; 2026 Bentley Kids. Proyecto Universitario en Ingeniería de Software. Desarrollado con Bootstrap 5.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    function mostrarConfirmacion() {
+        const confirmacion = document.getElementById('confirmacion');
+        confirmacion.classList.remove('d-none');
+    }
+</script>
 </body>
 </html>
